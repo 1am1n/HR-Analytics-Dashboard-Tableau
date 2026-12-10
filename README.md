@@ -5,6 +5,8 @@
 ![HR Analytics](https://img.shields.io/badge/HR-Analytics-orange)
 ![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
+### 🔗 [View the live interactive dashboard on Tableau Public](https://public.tableau.com/views/HRDashboard_17803087890050/HRSummary?:language=en-US&:display_count=n&:origin=viz_share_link)
+
 ---
 
 # 📊 Project Overview
