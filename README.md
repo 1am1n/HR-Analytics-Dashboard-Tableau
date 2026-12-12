@@ -135,8 +135,8 @@ This dashboard helps HR teams and management to:
 
 Aspiring Data Analyst | Tableau Developer | Data Visualization Enthusiast
 
-* GitHub: [(https://github.com/1am1n)]
-* LinkedIn: [https://www.linkedin.com/in/1am1n/]
+* GitHub: [github.com/1am1n](https://github.com/1am1n)
+* LinkedIn: [linkedin.com/in/dataamin](https://www.linkedin.com/in/dataamin)
 
 ---
 
